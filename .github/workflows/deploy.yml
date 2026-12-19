@@ -18,6 +18,7 @@ jobs:
       url: ${{ steps.pages.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - run: cp assets/icon.png public/icon.png
       - uses: actions/setup-node@v4
         with:
           node-version: 22
